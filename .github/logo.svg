@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="120" viewBox="0 0 560 120">
+  <rect x="0" y="0" width="560" height="120" rx="16" fill="#0f172a"/>
+  <g transform="translate(36,30)">
+    <rect x="0" y="0" width="60" height="60" rx="12" fill="#3776ab"/>
+    <path d="M16 20 L30 30 L16 40" fill="none" stroke="#ffd43b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="34" y1="42" x2="46" y2="42" stroke="#ffd43b" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="118" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#f8fafc">py-interview-deepdive</text>
+  <text x="120" y="92" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">read the docs · close them · say it out loud</text>
+</svg>
