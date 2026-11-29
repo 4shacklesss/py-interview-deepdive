@@ -65,6 +65,18 @@ A complete worked example (constructed): [assets/examples/example-question.md](a
 - **English answers**: both the 30-second and expanded versions can be generated in English.
 - **Verification**: conclusions the AI reasoned out without running anything are marked as unverified, with a way to check them locally (a concurrency script, `EXPLAIN ANALYZE`).
 
+## 🧰 What you need
+
+| Input | Required? | Notes |
+|---|---|---|
+| Resume | Yes | PDF, Markdown or plain text. The project bullets matter most |
+| Project code | Strongly recommended | A local folder or a GitHub URL. Without code it still works, but project findings are marked "not checked against code" |
+| Follow-up depth | Yes | Interview-frequent (recommended) / standard / deep |
+| Target market, answer language, whether you wrote the code yourself, modules to prioritize | Optional | Defaults are used if you skip them |
+| An empty notes folder | Recommended | All notes go here, never into your project |
+
+You don't need to memorize this: **on the first run the agent lists all of these in one message** and follows up on anything missing. After that, each question asks just one thing of you: read the docs, close them, and explain it in your own words.
+
 ## 📦 Install
 
 The repository root is the skill itself.
