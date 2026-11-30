@@ -20,7 +20,7 @@
 ### PG-锁-02 「先查再插」的竞态：两个请求同时创建同一个短码
 
 - 掌握度：★★☆ ｜ 首学：2026-12-01 ｜ 复习：⬜ D+1 ⬜ D+3 ⬜ D+7
-- 来源：🔧 项目 ｜ 优先级：P0
+- 项目：短链接服务 ｜ 类型：② 深挖 ｜ 优先级：P0
 - 项目关联：`app/routers/links.py:41-58` 自定义短码接口：先 `select` 查 `code` 是否存在，不存在再 `insert`；`links.code` 有 `UNIQUE` 约束（`alembic/versions/1a2b_init.py:22`）；`IntegrityError` 没有被捕获
 - 出处：[PG 事务隔离](https://www.postgresql.org/docs/current/transaction-iso.html)「Read Committed Isolation Level」；[PG 显式锁](https://www.postgresql.org/docs/current/explicit-locking.html)「Row-Level Locks」；[PG INSERT](https://www.postgresql.org/docs/current/sql-insert.html)「ON CONFLICT Clause」
 
