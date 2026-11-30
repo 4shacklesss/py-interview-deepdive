@@ -93,6 +93,12 @@ git clone https://github.com/4shacklesss/py-interview-deepdive.git ~/.claude/ski
 git clone https://github.com/4shacklesss/py-interview-deepdive.git ~/.agents/skills/py-interview-deepdive
 ```
 
+**推荐同时安装 [archify](https://github.com/tt-a1i/archify)**（可选）：装了以后，审查项目时会自动画出一张可交互的架构图，先看懂全局再做题。不装也能正常使用。
+
+```bash
+npx skills add tt-a1i/archify -g
+```
+
 **Claude 网页版 / App**：把仓库打成 zip，作为 skill 上传。网页版读不到你电脑上的代码，需要把关键文件（入口、模型、路由、迁移脚本）上传进对话；笔记它会输出成 Markdown，由你保存。
 
 ## 🚀 开始使用
@@ -152,5 +158,6 @@ py-interview-deepdive/
 
 ## 🙏 致谢
 
+- 架构图由 [archify](https://github.com/tt-a1i/archify)（作者 tt-a1i）生成，本项目只调用它，不包含它的代码。
 - 方法和整体结构来自 [InterviewRecall](https://github.com/ZaughterCoding/interviewrecall)，作者 Haokun Zheng（MIT）。
 - 资料来自各项目的官方文档；题库只引用链接，不附带原文。
